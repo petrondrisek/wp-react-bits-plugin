@@ -1,0 +1,30 @@
+{
+    "SplitText_text": {
+        "type": "string",
+        "default": "Custom text"
+    },
+    "SplitText_delay": {
+        "type": "number",
+        "default": 100
+    },
+    "SplitText_duration": {
+        "type": "number",
+        "default": 0.6
+    },
+    "SplitText_threshold": {
+        "type": "number",
+        "default": 0.1
+    },
+    "SplitText_textAlign": {
+        "type": "string",
+        "default": "center"
+    },
+    "SplitText_rootMargin": {
+        "type": "string",
+        "default": "-100px"
+    },
+    "SplitText_splitType": {
+        "type": "string",
+        "default": "chars"
+    }
+}

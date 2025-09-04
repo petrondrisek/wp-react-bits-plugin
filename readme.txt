@@ -1,0 +1,1 @@
+view is a React application, to make this plugin work properly view/build/static has to be moved to assets/static.

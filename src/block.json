@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "po-personal/react-bits",
+	"version": "0.1.0",
+	"title": "React bits block",
+	"category": "widgets",
+	"icon": "media-interactive",
+	"description": "An interactive block with the Interactivity API.",
+	"example": {},
+	"supports": {
+		"interactivity": false
+	},
+	"textdomain": "react-bits",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js",
+	"attributes": {
+		"element": {
+			"type": "string",
+			"default": "SplitText"
+		}
+	}
+}

@@ -1,0 +1,10 @@
+{
+    "InfiniteMenu_items": {
+        "type": "array",
+        "default": []
+    },
+    "InfiniteMenu_backgroundColor": {
+        "type": "array",
+        "default": [0, 0, 0]
+    }
+}

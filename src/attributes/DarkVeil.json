@@ -1,0 +1,26 @@
+{
+    "DarkVeil_speed": {
+        "type": "number",
+        "default": 0.5
+    },
+    "DarkVeil_hueShift": {
+        "type": "number",
+        "default": 0
+    },
+    "DarkVeil_noiseIntensity": {
+        "type": "number",
+        "default": 0
+    },
+    "DarkVeil_scanlineFrequency": {
+        "type": "number",
+        "default": 0
+    },
+    "DarkVeil_scanlineIntensity": {
+        "type": "number",
+        "default": 0
+    },
+    "DarkVeil_warpAmount": {
+        "type": "number",
+        "default": 0
+    }
+}

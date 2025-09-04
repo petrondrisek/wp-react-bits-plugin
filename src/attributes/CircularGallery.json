@@ -1,0 +1,26 @@
+{
+    "CircularGallery_items": {
+        "type": "array",
+        "default": []
+    },
+    "CircularGallery_bend": {
+        "type": "number",
+        "default": 3
+    },
+    "CircularGallery_textColor": {
+        "type": "color",
+        "default": "#ffffff"
+    },
+    "CircularGallery_borderRadius": {
+        "type": "number",
+        "default": 0.05
+    },
+    "CircularGallery_scrollSpeed": {
+        "type": "number",
+        "default": 2
+    },
+    "CircularGallery_scrollEase": {
+        "type": "number",
+        "default": 0.05
+    }
+}
