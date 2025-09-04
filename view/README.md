@@ -1,5 +1,7 @@
 React app - this is what will be seen from public. Wordpress has to only load the trigger HTML tags or static content before React inits, React then will be loaded into.
 
+After npm run build, the folder 'static' inside build has to be moved to it's parent folder assets to make this plugin work properly.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
